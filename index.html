@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderLust | Luxury & Bespoke Travel Agency</title>
+  <meta name="description" content="Experience the world's most exclusive destinations with WanderLust. Curated luxury travel packages, private tours, and elite accommodations.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">
+      <i class="fa-solid fa-compass"></i><span>Wander</span>Lust
+    </a>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" class="nav-item active">Home</a>
+      <a href="destinations.html" class="nav-item">Destinations</a>
+      <a href="packages.html" class="nav-item">Packages</a>
+      <a href="about.html" class="nav-item">About</a>
+      <a href="contact.html" class="nav-item">Contact</a>
+    </div>
+    <button class="nav-cta" onclick="openBookingModal()">Book Now</button>
+    <div class="menu-btn" id="menu-btn">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-subtitle">Bespoke Journeys</span>
+      <h1 class="hero-title">Discover the World’s <span>Most Exclusive</span> Escapes</h1>
+      <p class="hero-desc">Curating ultra-luxury, tailormade itineraries for discerning travelers who seek the extraordinary.</p>
+      <a href="destinations.html" class="glow-btn">Explore Destinations</a>
+    </div>
+  </header>
+
+  <!-- Search Destination Box -->
+  <div class="search-container glass-card reveal">
+    <form class="search-form" onsubmit="handleSearch(event)">
+      <div class="input-group">
+        <label for="destination">Where to?</label>
+        <div class="input-wrapper">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <input type="text" id="destination" placeholder="Country, City or Island" required>
+        </div>
+      </div>
+      <div class="input-group">
+        <label for="travel-date">When?</label>
+        <div class="input-wrapper">
+          <i class="fa-solid fa-calendar-days"></i>
+          <input type="date" id="travel-date" required>
+        </div>
+      </div>
+      <div class="input-group">
+        <label for="travel-type">Travel Type</label>
+        <div class="input-wrapper">
+          <i class="fa-solid fa-gem"></i>
+          <select id="travel-type">
+            <option value="private-villa">Private Villa Stay</option>
+            <option value="luxury-cruise">Luxury Cruise</option>
+            <option value="yacht-charter">Yacht Charter</option>
+            <option value="custom-itinerary">Bespoke Itinerary</option>
+            <option value="wellness-retreat">Wellness Retreat</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="search-btn">
+        <i class="fa-solid fa-magnifying-glass"></i> Search
+      </button>
+    </form>
+  </div>
+
+  <!-- Popular Destinations Summary Section -->
+  <section id="destinations-summary" class="reveal">
+    <div class="section-header">
+      <span class="section-subtitle">Handpicked Escapes</span>
+      <h2 class="section-title">Popular <span>Destinations</span></h2>
+      <p>Uncover stunning, highly curated destinations around the globe that embody timeless elegance and pristine beauty.</p>
+    </div>
+    
+    <div class="destinations-grid">
+      <!-- Destination 1: Maldives -->
+      <div class="destination-card glass-card">
+        <div class="destination-img-container">
+          <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80" alt="Maldives Lagoon" class="destination-img">
+        </div>
+        <div class="destination-overlay">
+          <div class="destination-info">
+            <span class="dest-tag">Indian Ocean</span>
+            <h3 class="dest-name">Maldives</h3>
+            <p class="dest-desc">Overwater villas, crystalline lagoons, and customized marine life expeditions in complete privacy.</p>
+            <a href="contact.html" class="dest-link">Inquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Destination 2: Santorini -->
+      <div class="destination-card glass-card">
+        <div class="destination-img-container">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80" alt="Santorini Caldera" class="destination-img">
+        </div>
+        <div class="destination-overlay">
+          <div class="destination-info">
+            <span class="dest-tag">Greece</span>
+            <h3 class="dest-name">Santorini</h3>
+            <p class="dest-desc">Breathtaking caldera views, private infinity pools, and exclusive wine-tasting yacht tours at sunset.</p>
+            <a href="contact.html" class="dest-link">Inquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Destination 3: Amalfi Coast -->
+      <div class="destination-card glass-card">
+        <div class="destination-img-container">
+          <img src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=800&q=80" alt="Amalfi Coast Cliffs" class="destination-img">
+        </div>
+        <div class="destination-overlay">
+          <div class="destination-info">
+            <span class="dest-tag">Italy</span>
+            <h3 class="dest-name">Amalfi Coast</h3>
+            <p class="dest-desc">Dramatic clifftop luxury hotels, private yacht excursions, and elite Michelin-starred dining along the coastline.</p>
+            <a href="contact.html" class="dest-link">Inquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 50px;">
+      <a href="destinations.html" class="glow-btn">View All Destinations</a>
+    </div>
+  </section>
+
+  <!-- Luxury Packages Summary Section -->
+  <section id="packages-summary" class="section-bg-alt reveal">
+    <div class="section-header">
+      <span class="section-subtitle">Exquisite Travel Packages</span>
+      <h2 class="section-title">Luxury <span>Signature Packages</span></h2>
+      <p>Indulge in all-inclusive journeys featuring elite flights, personal concierges, and ultra-luxurious accommodations.</p>
+    </div>
+    
+    <div class="packages-grid">
+      <!-- Package 1 -->
+      <div class="package-card glass-card">
+        <div class="package-img-box">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Luxury Resort Island" class="package-img">
+          <span class="package-badge">Best Seller</span>
+        </div>
+        <div class="package-details">
+          <div class="package-meta">
+            <div class="package-duration">
+              <i class="fa-regular fa-clock"></i> 7 Days / 6 Nights
+            </div>
+            <div class="package-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span>5.0</span>
+            </div>
+          </div>
+          <h3 class="package-title">The Golden Maldives Sanctuary</h3>
+          <p class="package-desc">Stay in a private overwater mansion with slide access, a personal butler, private chef, and custom spa rituals.</p>
+          <div class="package-footer">
+            <div class="package-price">
+              <span class="price-lbl">Starting From</span>
+              <span class="price-val">$12,500</span>
+            </div>
+            <button class="package-btn" onclick="openBookingModal('The Golden Maldives Sanctuary')">View Details</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Package 2 -->
+      <div class="package-card glass-card">
+        <div class="package-img-box">
+          <img src="https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=crop&w=800&q=80" alt="Yacht Mediterranean" class="package-img">
+          <span class="package-badge">Elite Choice</span>
+        </div>
+        <div class="package-details">
+          <div class="package-meta">
+            <div class="package-duration">
+              <i class="fa-regular fa-clock"></i> 10 Days / 9 Nights
+            </div>
+            <div class="package-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span>4.9</span>
+            </div>
+          </div>
+          <h3 class="package-title">Mediterranean Yacht Odyssey</h3>
+          <p class="package-desc">Charter a premium private yacht cruising past Monaco, Saint-Tropez, and Amalfi with full VIP onboard services.</p>
+          <div class="package-footer">
+            <div class="package-price">
+              <span class="price-lbl">Starting From</span>
+              <span class="price-val">$24,900</span>
+            </div>
+            <button class="package-btn" onclick="openBookingModal('Mediterranean Yacht Odyssey')">View Details</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Package 3 -->
+      <div class="package-card glass-card">
+        <div class="package-img-box">
+          <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80" alt="African Safari Luxury" class="package-img">
+          <span class="package-badge">New Journey</span>
+        </div>
+        <div class="package-details">
+          <div class="package-meta">
+            <div class="package-duration">
+              <i class="fa-regular fa-clock"></i> 8 Days / 7 Nights
+            </div>
+            <div class="package-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>4.8</span>
+            </div>
+          </div>
+          <h3 class="package-title">Bespoke Serengeti Sky Lodge</h3>
+          <p class="package-desc">Fly via private helicopter to a luxury treehouse chalet, enjoying exclusive game drives and hot air balloon safaris.</p>
+          <div class="package-footer">
+            <div class="package-price">
+              <span class="price-lbl">Starting From</span>
+              <span class="price-val">$18,200</span>
+            </div>
+            <button class="package-btn" onclick="openBookingModal('Bespoke Serengeti Sky Lodge')">View Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 50px;">
+      <a href="packages.html" class="glow-btn">View All Packages</a>
+    </div>
+  </section>
+
+  <!-- About Preview Section -->
+  <section id="about-summary" class="reveal">
+    <div class="about-container">
+      <div class="about-content">
+        <span class="section-subtitle">Who We Are</span>
+        <h2 class="section-title" style="text-align: left;">Crafting Perfect <span>Lifestyles</span>, Not Just Trips</h2>
+        <p class="about-p">At WanderLust, we believe travel is an art form. For over a decade, we have designed customized itineraries that bridge the gap between luxury accommodations and deep, cultural immersion.</p>
+        <p class="about-p">We look after every minor detail — from private airfield transfers to VIP access to historic wonders.</p>
+        
+        <div style="margin-top: 30px;">
+          <a href="about.html" class="glow-btn">Read Our Story</a>
+        </div>
+      </div>
+      
+      <div class="about-img-box">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Resort Beach Sunset" class="about-img-large">
+        <img src="https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=600&q=80" alt="Pool side luxury" class="about-img-small">
+        <div class="about-badge">
+          <h3>10+</h3>
+          <p>Years of Excellence</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews / Testimonials Section -->
+  <section class="section-bg-alt reveal">
+    <div class="section-header">
+      <span class="section-subtitle">Guest Testimonials</span>
+      <h2 class="section-title">What Our <span>Distinguished Guests</span> Say</h2>
+      <p>We pride ourselves on creating unforgettable memories that stay with our guests long after their return.</p>
+    </div>
+    
+    <div class="reviews-carousel-container">
+      <div class="reviews-track" id="reviews-track">
+        <!-- Review 1 -->
+        <div class="review-card glass-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-quote">"WanderLust curated the most spectacular anniversary trip to the Maldives. The level of detail was mind-blowing, and the overwater villa was paradise. Our personal concierge felt like family by the end."</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Victoria K." class="author-img">
+            <div class="author-info">
+              <h4>Victoria Kensington</h4>
+              <p>London, UK</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Review 2 -->
+        <div class="review-card glass-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-quote">"The Mediterranean yacht charter was flawless. Skippers, catering, private guides, and fast-track entry to historic villas. WanderLust removes all stress from traveling."</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Marcus A." class="author-img">
+            <div class="author-info">
+              <h4>Marcus Aurelius D.</h4>
+              <p>New York, USA</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Review 3 -->
+        <div class="review-card glass-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-quote">"Unbelievable access. We had private viewings of temples in Kyoto and private heli-flights over New Zealand. WanderLust creates experiences money normally can't buy."</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Jean-Pierre L." class="author-img">
+            <div class="author-info">
+              <h4>Jean-Pierre Laurent</h4>
+              <p>Paris, France</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Reviews Carousel Navigation Buttons -->
+      <div class="reviews-nav">
+        <button class="rev-btn" id="rev-prev"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="rev-btn" id="rev-next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter reveal">
+    <div class="newsletter-box glass-card">
+      <h2>Subscribe to the Wanderer's Journal</h2>
+      <p>Get exclusive access to private villa deals, limited-capacity itineraries, and premium travel insights directly to your inbox.</p>
+      <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+        <input type="email" placeholder="Your Email Address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <!-- Col 1 -->
+      <div class="footer-col footer-about">
+        <h3>WanderLust</h3>
+        <p>A trusted global advisor in premium, elite-tier luxury travel. Designing experiences that elevate the spirit and inspire wonder.</p>
+        <div class="social-icons-row">
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+      
+      <!-- Col 2 -->
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Luxury Packages</a></li>
+          <li><a href="about.html">About Our Agency</a></li>
+          <li><a href="contact.html">Concierge Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Col 3 -->
+      <div class="footer-col">
+        <h3>Popular Escapes</h3>
+        <ul class="footer-links">
+          <li><a href="destinations.html">The Maldives</a></li>
+          <li><a href="destinations.html">Santorini, Greece</a></li>
+          <li><a href="destinations.html">Amalfi Coast, Italy</a></li>
+          <li><a href="destinations.html">Serengeti, Tanzania</a></li>
+          <li><a href="destinations.html">Kyoto Gardens, Japan</a></li>
+        </ul>
+      </div>
+      
+      <!-- Col 4 -->
+      <div class="footer-col footer-newsletter">
+        <h3>Newsletter</h3>
+        <p>Sign up to receive our monthly print magazine recommendations and luxury cruise discount offers.</p>
+        <form class="footer-subscribe-form" onsubmit="handleNewsletterSubmit(event)">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit"><i class="fa-regular fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 WanderLust Bespoke Travel Ltd. All rights reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp / Support Icon -->
+  <a href="https://wa.me/442079460958" target="_blank" class="floating-action-btn" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- JS Script -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Our Agency | WanderLust Bespoke Travel</title>
+  <meta name="description" content="Learn about WanderLust, our history, core values, and our dedication to crafting ultra-luxury bespoke travel experiences.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    /* Unique Subpage Hero Styling */
+    .subpage-hero {
+      padding-top: 150px;
+      padding-bottom: 80px;
+      background: linear-gradient(rgba(2, 8, 19, 0.75), rgba(2, 8, 19, 0.95)), 
+                  url('https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+    }
+    .subpage-hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+    .subpage-hero h1 span {
+      color: var(--color-gold);
+      font-style: italic;
+      font-weight: 400;
+    }
+    .subpage-hero p {
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: var(--color-text-muted);
+    }
+
+    /* Extra Core Values Section Style */
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin-top: 50px;
+    }
+    .value-card {
+      padding: 40px 30px;
+      text-align: center;
+    }
+    .value-icon {
+      font-size: 2.2rem;
+      color: var(--color-gold);
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+    }
+    .value-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+      font-family: var(--font-sans);
+    }
+    .value-card p {
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="logo">
+      <i class="fa-solid fa-compass"></i><span>Wander</span>Lust
+    </a>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" class="nav-item">Home</a>
+      <a href="destinations.html" class="nav-item">Destinations</a>
+      <a href="packages.html" class="nav-item">Packages</a>
+      <a href="about.html" class="nav-item active">About</a>
+      <a href="contact.html" class="nav-item">Contact</a>
+    </div>
+    <button class="nav-cta" onclick="openBookingModal()">Book Now</button>
+    <div class="menu-btn" id="menu-btn">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Subpage Header Banner -->
+  <header class="subpage-hero">
+    <h1>Our Luxury <span>Legacy</span></h1>
+    <p>Discover our philosophy of travel, dedicated hospitality networks, and details that set our bespoke services apart.</p>
+  </header>
+
+  <!-- About Section -->
+  <section id="about-details" class="reveal">
+    <div class="about-container">
+      <div class="about-content">
+        <span class="section-subtitle">The Art of Travel</span>
+        <h2 class="section-title" style="text-align: left;">Crafting Perfect <span>Lifestyles</span>, Not Just Trips</h2>
+        <p class="about-p">At WanderLust, we believe travel is an art form. Founded in London in 2015, we have designed customized itineraries that bridge the gap between luxury accommodations and deep, cultural immersion.</p>
+        <p class="about-p">We look after every minor detail — from private airfield transfers and fast-track immigration clearances to VIP tables at elite dining spots and insider access to historic wonders. Our connections are deep, allowing us to resolve complex itineraries and bookings seamlessly.</p>
+        
+        <div class="about-features" style="margin-top: 30px;">
+          <div class="about-feature-item">
+            <div class="about-feature-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="about-feature-text">
+              <h4>Uncompromising Safety</h4>
+              <p>24/7 global support coverage and top-tier travel insurance integration.</p>
+            </div>
+          </div>
+          
+          <div class="about-feature-item">
+            <div class="about-feature-icon">
+              <i class="fa-solid fa-handshake"></i>
+            </div>
+            <div class="about-feature-text">
+              <h4>Bespoke Customization</h4>
+              <p>100% tailor-made trip planning matching your exact dietary, lifestyle, and pacing needs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="about-img-box">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Resort Beach Sunset" class="about-img-large">
+        <img src="https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=600&q=80" alt="Pool side luxury" class="about-img-small">
+        <div class="about-badge">
+          <h3>10+</h3>
+          <p>Years of Excellence</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Values Section -->
+  <section id="values" class="section-bg-alt reveal">
+    <div class="section-header">
+      <span class="section-subtitle">Our Commitments</span>
+      <h2 class="section-title">WanderLust <span>Core Values</span></h2>
+      <p>Our guiding values drive our relationships with clients, hoteliers, and local communities around the world.</p>
+    </div>
+
+    <div class="values-grid">
+      <!-- Value 1 -->
+      <div class="value-card glass-card">
+        <i class="fa-solid fa-brush value-icon"></i>
+        <h3>Bespoke Artistry</h3>
+        <p>We treat trip curation as an artistic discipline. No templates, no generic stops—only handpicked details customized around your individual lifestyle rhythm.</p>
+      </div>
+
+      <!-- Value 2 -->
+      <div class="value-card glass-card">
+        <i class="fa-solid fa-plane-departure value-icon"></i>
+        <h3>Elite Networks</h3>
+        <p>Access what others cannot. From private airfield clearance to closed-door viewings of national monuments, our partnerships grant you elite hospitality entry.</p>
+      </div>
+
+      <!-- Value 3 -->
+      <div class="value-card glass-card">
+        <i class="fa-solid fa-headset value-icon"></i>
+        <h3>Concierge Devotion</h3>
+        <p>A dedicated personal concierge matches your time-zone throughout your journey, standing by to adjust itinerary variables in real-time if conditions change.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter reveal">
+    <div class="newsletter-box glass-card">
+      <h2>Subscribe to the Wanderer's Journal</h2>
+      <p>Get exclusive access to private villa deals, limited-capacity itineraries, and premium travel insights directly to your inbox.</p>
+      <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+        <input type="email" placeholder="Your Email Address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <h3>WanderLust</h3>
+        <p>A trusted global advisor in premium, elite-tier luxury travel. Designing experiences that elevate the spirit and inspire wonder.</p>
+        <div class="social-icons-row">
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Luxury Packages</a></li>
+          <li><a href="about.html">About Our Agency</a></li>
+          <li><a href="contact.html">Concierge Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Popular Escapes</h3>
+        <ul class="footer-links">
+          <li><a href="destinations.html">The Maldives</a></li>
+          <li><a href="destinations.html">Santorini, Greece</a></li>
+          <li><a href="destinations.html">Amalfi Coast, Italy</a></li>
+          <li><a href="destinations.html">Serengeti, Tanzania</a></li>
+          <li><a href="destinations.html">Kyoto Gardens, Japan</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col footer-newsletter">
+        <h3>Newsletter</h3>
+        <p>Sign up to receive our monthly print magazine recommendations and luxury cruise discount offers.</p>
+        <form class="footer-subscribe-form" onsubmit="handleNewsletterSubmit(event)">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit"><i class="fa-regular fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 WanderLust Bespoke Travel Ltd. All rights reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp / Support Icon -->
+  <a href="https://wa.me/442079460958" target="_blank" class="floating-action-btn" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- JS Script -->
+  <script src="script.js"></script>
+</body>
+</html>

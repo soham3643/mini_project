@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Our Concierge | WanderLust Bespoke Travel</title>
+  <meta name="description" content="Reach out to WanderLust's Mayfair concierge office. Plan your next luxury bespoke itinerary with our elite private travel advisors.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    /* Unique Subpage Hero Styling */
+    .subpage-hero {
+      padding-top: 150px;
+      padding-bottom: 80px;
+      background: linear-gradient(rgba(2, 8, 19, 0.75), rgba(2, 8, 19, 0.95)), 
+                  url('https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+    }
+    .subpage-hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+    .subpage-hero h1 span {
+      color: var(--color-gold);
+      font-style: italic;
+      font-weight: 400;
+    }
+    .subpage-hero p {
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: var(--color-text-muted);
+    }
+
+    /* Premium Map Simulation Styling */
+    .map-simulation {
+      margin-top: 60px;
+      height: 350px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #071328 0%, #020813 100%);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    .map-grid-lines {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: linear-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(212, 175, 55, 0.05) 1px, transparent 1px);
+      background-size: 30px 30px;
+      z-index: 1;
+    }
+    .map-radar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(212, 175, 55, 0.4);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      animation: pulseRadar 3s infinite ease-out;
+    }
+    .map-radar-pin {
+      width: 15px;
+      height: 15px;
+      background-color: var(--color-gold);
+      border-radius: 50%;
+      box-shadow: 0 0 15px var(--color-gold);
+      z-index: 3;
+    }
+    .map-info {
+      z-index: 2;
+      margin-top: 25px;
+    }
+    .map-info h4 {
+      font-size: 1.3rem;
+      color: var(--color-gold);
+      font-family: var(--font-sans);
+      margin-bottom: 5px;
+    }
+    .map-info p {
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    @keyframes pulseRadar {
+      0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+      70% { box-shadow: 0 0 0 40px rgba(212, 175, 55, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="logo">
+      <i class="fa-solid fa-compass"></i><span>Wander</span>Lust
+    </a>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" class="nav-item">Home</a>
+      <a href="destinations.html" class="nav-item">Destinations</a>
+      <a href="packages.html" class="nav-item">Packages</a>
+      <a href="about.html" class="nav-item">About</a>
+      <a href="contact.html" class="nav-item active">Contact</a>
+    </div>
+    <button class="nav-cta" onclick="openBookingModal()">Book Now</button>
+    <div class="menu-btn" id="menu-btn">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Subpage Header Banner -->
+  <header class="subpage-hero">
+    <h1>Concierge <span>Contact</span></h1>
+    <p>Initiate your bespoke trip design. Reach out to discuss your destination, group size, and preferred style of travel.</p>
+  </header>
+
+  <!-- Contact Grid Section -->
+  <section id="contact-details" class="reveal">
+    <div class="contact-container">
+      <!-- Contact Info Box -->
+      <div class="contact-info-box glass-card">
+        <h3>Concierge Office</h3>
+        <div class="contact-details-list">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="contact-text">
+              <h4>Address</h4>
+              <p>Suite 404, Elite Boulevard, Mayfair, London, W1S 2YF</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <div class="contact-text">
+              <h4>Phone</h4>
+              <p>+44 20 7946 0958</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <div class="contact-text">
+              <h4>Email</h4>
+              <p>concierge@wanderlust-luxury.com</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-socials">
+          <h4>Follow Our Journey</h4>
+          <div class="social-icons-row">
+            <div class="social-icon-btn"><i class="fa-brands fa-instagram"></i></div>
+            <div class="social-icon-btn"><i class="fa-brands fa-pinterest-p"></i></div>
+            <div class="social-icon-btn"><i class="fa-brands fa-youtube"></i></div>
+            <div class="social-icon-btn"><i class="fa-brands fa-facebook-f"></i></div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Contact Form Box -->
+      <div class="contact-form-box glass-card">
+        <h3>Begin Your Inquiry</h3>
+        <form onsubmit="handleInquiry(event)">
+          <div class="form-grid">
+            <input type="text" placeholder="Full Name" class="contact-input-field" required>
+            <input type="email" placeholder="Email Address" class="contact-input-field" required>
+          </div>
+          <div class="form-grid">
+            <input type="text" placeholder="Approximate Budget (USD)" class="contact-input-field">
+            <input type="text" placeholder="Target Destination" class="contact-input-field" required>
+          </div>
+          <div class="form-group-full">
+            <textarea placeholder="Tell us about your dream vacation (preferred dates, number of guests, travel style)..." class="contact-input-field" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Inquiry</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Map Simulation Panel -->
+    <div class="map-simulation reveal">
+      <div class="map-grid-lines"></div>
+      <div class="map-radar">
+        <div class="map-radar-pin"></div>
+      </div>
+      <div class="map-info">
+        <h4>Mayfair Office Coordinates</h4>
+        <p>51.5074° N, 0.1278° W &bull; London HQ</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter reveal">
+    <div class="newsletter-box glass-card">
+      <h2>Subscribe to the Wanderer's Journal</h2>
+      <p>Get exclusive access to private villa deals, limited-capacity itineraries, and premium travel insights directly to your inbox.</p>
+      <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+        <input type="email" placeholder="Your Email Address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <h3>WanderLust</h3>
+        <p>A trusted global advisor in premium, elite-tier luxury travel. Designing experiences that elevate the spirit and inspire wonder.</p>
+        <div class="social-icons-row">
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Luxury Packages</a></li>
+          <li><a href="about.html">About Our Agency</a></li>
+          <li><a href="contact.html">Concierge Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Popular Escapes</h3>
+        <ul class="footer-links">
+          <li><a href="destinations.html">The Maldives</a></li>
+          <li><a href="destinations.html">Santorini, Greece</a></li>
+          <li><a href="destinations.html">Amalfi Coast, Italy</a></li>
+          <li><a href="destinations.html">Serengeti, Tanzania</a></li>
+          <li><a href="destinations.html">Kyoto Gardens, Japan</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col footer-newsletter">
+        <h3>Newsletter</h3>
+        <p>Sign up to receive our monthly print magazine recommendations and luxury cruise discount offers.</p>
+        <form class="footer-subscribe-form" onsubmit="handleNewsletterSubmit(event)">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit"><i class="fa-regular fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 WanderLust Bespoke Travel Ltd. All rights reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp / Support Icon -->
+  <a href="https://wa.me/442079460958" target="_blank" class="floating-action-btn" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- JS Script -->
+  <script src="script.js"></script>
+</body>
+</html>

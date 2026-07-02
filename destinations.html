@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Destinations | WanderLust Bespoke Travel</title>
+  <meta name="description" content="Explore our handpicked collection of exclusive travel destinations. Custom itineraries in Santorini, Maldives, Switzerland, Japan and more.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    /* Unique Subpage Hero Styling */
+    .subpage-hero {
+      padding-top: 150px;
+      padding-bottom: 80px;
+      background: linear-gradient(rgba(2, 8, 19, 0.75), rgba(2, 8, 19, 0.95)), 
+                  url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+    }
+    .subpage-hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+    .subpage-hero h1 span {
+      color: var(--color-gold);
+      font-style: italic;
+      font-weight: 400;
+    }
+    .subpage-hero p {
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: var(--color-text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="logo">
+      <i class="fa-solid fa-compass"></i><span>Wander</span>Lust
+    </a>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" class="nav-item">Home</a>
+      <a href="destinations.html" class="nav-item active">Destinations</a>
+      <a href="packages.html" class="nav-item">Packages</a>
+      <a href="about.html" class="nav-item">About</a>
+      <a href="contact.html" class="nav-item">Contact</a>
+    </div>
+    <button class="nav-cta" onclick="openBookingModal()">Book Now</button>
+    <div class="menu-btn" id="menu-btn">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Subpage Header Banner -->
+  <header class="subpage-hero">
+    <h1>Exclusive <span>Destinations</span></h1>
+    <p>We unlock access to the world's most remote retreats, cultural capitals, and pristine sanctuaries with customized schedules.</p>
+  </header>
+
+  <!-- Search Filter Overlay Box -->
+  <div class="search-container glass-card reveal" style="margin-top: -40px; margin-bottom: 60px;">
+    <form class="search-form" onsubmit="handleSearch(event)">
+      <div class="input-group">
+        <label for="destination">Filter Location</label>
+        <div class="input-wrapper">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <input type="text" id="destination" placeholder="Where do you want to explore?" required>
+        </div>
+      </div>
+      <div class="input-group">
+        <label for="travel-date">Ideal Date</label>
+        <div class="input-wrapper">
+          <i class="fa-solid fa-calendar-days"></i>
+          <input type="date" id="travel-date" required>
+        </div>
+      </div>
+      <div class="input-group">
+        <label for="travel-type">Experience Style</label>
+        <div class="input-wrapper">
+          <i class="fa-solid fa-gem"></i>
+          <select id="travel-type">
+            <option value="private-villa">Private Villa Stay</option>
+            <option value="luxury-cruise">Luxury Cruise</option>
+            <option value="yacht-charter">Yacht Charter</option>
+            <option value="custom-itinerary">Bespoke Itinerary</option>
+            <option value="wellness-retreat">Wellness Retreat</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="search-btn">
+        <i class="fa-solid fa-filter"></i> Search Filter
+      </button>
+    </form>
+  </div>
+
+  <!-- Full Destinations Grid Section -->
+  <section id="all-destinations" style="padding-top: 20px;">
+    <div class="destinations-grid">
+      <!-- Maldives -->
+      <div class="destination-card glass-card reveal">
+        <div class="destination-img-container">
+          <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80" alt="Maldives Lagoon" class="destination-img">
+        </div>
+        <div class="destination-overlay">
+          <div class="destination-info">
+            <span class="dest-tag">Indian Ocean</span>
+            <h3 class="dest-name">Maldives</h3>
+            <p class="dest-desc">Overwater villas, crystalline lagoons, and customized marine life expeditions in complete privacy.</p>
+            <a href="contact.html" class="dest-link">Inquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Santorini -->
+      <div class="destination-card glass-card reveal">
+        <div class="destination-img-container">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80" alt="Santorini Caldera" class="destination-img">
+        </div>
+        <div class="destination-overlay">
+          <div class="destination-info">
+            <span class="dest-tag">Greece</span>
+            <h3 class="dest-name">Santorini</h3>
+            <p class="dest-desc">Breathtaking caldera views, private infinity pools, and exclusive wine-tasting yacht tours at sunset.</p>
+            <a href="contact.html" class="dest-link">Inquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Amalfi Coast -->
+      <div class="destination-card glass-card reveal">
+        <div class="destination-img-container">
+          <img src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=800&q=80" alt="Amalfi Coast Cliffs" class="destination-img">
+        </div>
+        <div class="destination-overlay">
+          <div class="destination-info">
+            <span class="dest-tag">Italy</span>
+            <h3 class="dest-name">Amalfi Coast</h3>
+            <p class="dest-desc">Dramatic clifftop luxury hotels, private yacht excursions, and elite Michelin-starred dining along the coastline.</p>
+            <a href="contact.html" class="dest-link">Inquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Swiss Alps -->
+      <div class="destination-card glass-card reveal">
+        <div class="destination-img-container">
+          <img src="https://images.unsplash.com/photo-1502784444187-359ac186c5bb?auto=format&fit=crop&w=800&q=80" alt="Swiss Alps Chalet" class="destination-img">
+        </div>
+        <div class="destination-overlay">
+          <div class="destination-info">
+            <span class="dest-tag">Switzerland</span>
+            <h3 class="dest-name">Swiss Alps</h3>
+            <p class="dest-desc">Ski-in ski-out luxury chalets, private heli-safaris, and high-altitude thermal wellness spas in Zermatt.</p>
+            <a href="contact.html" class="dest-link">Inquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kyoto -->
+      <div class="destination-card glass-card reveal">
+        <div class="destination-img-container">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Kyoto Zen Gardens" class="destination-img">
+        </div>
+        <div class="destination-overlay">
+          <div class="destination-info">
+            <span class="dest-tag">Japan</span>
+            <h3 class="dest-name">Kyoto</h3>
+            <p class="dest-desc">Serene bamboo temple walks, bespoke five-star ryokan retreats, and ancient tea ceremonies with local masters.</p>
+            <a href="contact.html" class="dest-link">Inquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- French Riviera -->
+      <div class="destination-card glass-card reveal">
+        <div class="destination-img-container">
+          <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80" alt="St Tropez Beach" class="destination-img">
+        </div>
+        <div class="destination-overlay">
+          <div class="destination-info">
+            <span class="dest-tag">France</span>
+            <h3 class="dest-name">French Riviera</h3>
+            <p class="dest-desc">Mega yacht charters in St. Tropez, private beach clubs in Cannes, and historic clifftop estates in Èze.</p>
+            <a href="contact.html" class="dest-link">Inquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter reveal">
+    <div class="newsletter-box glass-card">
+      <h2>Subscribe to the Wanderer's Journal</h2>
+      <p>Get exclusive access to private villa deals, limited-capacity itineraries, and premium travel insights directly to your inbox.</p>
+      <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+        <input type="email" placeholder="Your Email Address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <h3>WanderLust</h3>
+        <p>A trusted global advisor in premium, elite-tier luxury travel. Designing experiences that elevate the spirit and inspire wonder.</p>
+        <div class="social-icons-row">
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" class="social-icon-btn"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Luxury Packages</a></li>
+          <li><a href="about.html">About Our Agency</a></li>
+          <li><a href="contact.html">Concierge Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Popular Escapes</h3>
+        <ul class="footer-links">
+          <li><a href="destinations.html">The Maldives</a></li>
+          <li><a href="destinations.html">Santorini, Greece</a></li>
+          <li><a href="destinations.html">Amalfi Coast, Italy</a></li>
+          <li><a href="destinations.html">Serengeti, Tanzania</a></li>
+          <li><a href="destinations.html">Kyoto Gardens, Japan</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col footer-newsletter">
+        <h3>Newsletter</h3>
+        <p>Sign up to receive our monthly print magazine recommendations and luxury cruise discount offers.</p>
+        <form class="footer-subscribe-form" onsubmit="handleNewsletterSubmit(event)">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit"><i class="fa-regular fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 WanderLust Bespoke Travel Ltd. All rights reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp / Support Icon -->
+  <a href="https://wa.me/442079460958" target="_blank" class="floating-action-btn" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- JS Script -->
+  <script src="script.js"></script>
+</body>
+</html>
